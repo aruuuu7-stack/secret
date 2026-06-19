@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Приглашение ❤️</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Экран 1 -->
+    <div class="card active" id="page1">
+        <div class="emoji">🐱🌹🐱</div>
+        <h2>Вы пойдётее со мной на свидание?</h2>
+
+        <div class="buttons">
+            <button class="pink-btn" onclick="showPage(2)">Да ❤️</button>
+            <button class="gray-btn" id="noBtn">Нет 😒</button>
+        </div>
+    </div>
+
+    <!-- Экран 2 -->
+    <div class="card" id="page2">
+        <div class="emoji">🐱💕🐱</div>
+        <h2>Подожди... Вы действительно согласны?</h2>
+        <p>Я уже была готова услышать "нет" 😳</p>
+
+        <button class="pink-btn" onclick="showPage(3)">
+            Да да да 💖
+        </button>
+    </div>
+
+    <!-- Экран 3 -->
+    <div class="card" id="page3">
+        <div class="emoji">❤️</div>
+
+        <h2>Когда вы свободны?</h2>
+
+        <input type="date" id="date">
+
+        <input type="time" id="time">
+
+        <button class="pink-btn" onclick="showPage(4)">
+            Выбрать дату 💕
+        </button>
+    </div>
+
+    <!-- Экран 4 -->
+    <div class="card" id="page4">
+
+        <h2>Что вы хотите? 🍴</h2>
+
+        <div class="foods">
+
+            <div class="food" onclick="selectFood(this)">
+                🍕<br>Пицца
+            </div>
+
+            <div class="food" onclick="selectFood(this)">
+                🍣<br>Суши
+            </div>
+
+            <div class="food" onclick="selectFood(this)">
+                🍔<br>Бургер
+            </div>
+
+            <div class="food" onclick="selectFood(this)">
+                🥟<br>Самса
+            </div>
+
+            <div class="food" onclick="selectFood(this)">
+                🍜<br>Рамен
+            </div>
+
+            <div class="food" onclick="selectFood(this)">
+                ❤️<br>Любое
+            </div>
+
+        </div>
+
+        <button class="pink-btn" onclick="finishDate()">
+            Готово 💘
+        </button>
+
+    </div>
+
+    <!-- Финал -->
+    <div class="card" id="page5">
+
+        <div class="emoji">🎉❤️🎉</div>
+
+        <h2>Урааа!</h2>
+
+        <p id="result"></p>
+
+        <h3>
+            Теперь у меня официально есть свидание 😍
+        </h3>
+
+    </div>
+
+</div>
+
+<div id="hearts"></div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
